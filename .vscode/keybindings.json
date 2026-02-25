@@ -1,0 +1,12 @@
+[
+    {
+        "key": "ctrl+shift+f5",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Flash (OpenOCD)"
+    },
+    {
+        "key": "ctrl+shift+f6",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Flash (STM32CubeProgrammer)"
+    }
+]

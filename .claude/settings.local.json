@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Bash(code --list-extensions:*)",
+      "Bash(findstr:*)"
+    ]
+  }
+}
